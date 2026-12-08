@@ -37,7 +37,7 @@ on, following the procedure identified during the initial investigation. Once th
 (8N1).
 <br>
 <br>
-![img8](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/8.png)
+![img8](img/8.png)
 <br>
 <br>
 After successful initialization, the module displayed a welcome message in SSCOM, confirming that the board was powered and that serial communication with the computer had been established. This initial response provided a useful starting
