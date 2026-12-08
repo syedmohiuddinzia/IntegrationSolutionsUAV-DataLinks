@@ -35,7 +35,9 @@ architecture and configuration commands of the T900 could differ from those of t
 During the inspection, a small push button was identified on the OEM board. This button was used to initiate the module's default configuration or startup procedure. The button was held in the required position while the board was powered
 on, following the procedure identified during the initial investigation. Once the module powered up, a serial communication connection was established with a computer using SSCOM serial terminal software. The serial interface was initially configured with the default communication parameters of 9600 baud, 8 data bits, no parity, and 1 stop bit
 (8N1).
-
+<br>
+<br>
+![img8](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/8.png)
 <br>
 <br>
 After successful initialization, the module displayed a welcome message in SSCOM, confirming that the board was powered and that serial communication with the computer had been established. This initial response provided a useful starting
