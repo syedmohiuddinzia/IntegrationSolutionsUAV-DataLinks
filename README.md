@@ -33,9 +33,7 @@ user manual was consulted as a reference for understanding the configuration int
 architecture and configuration commands of the T900 could differ from those of the original Microhard product.
 <br clear="right"/>
 During the inspection, a small push button was identified on the OEM board. This button was used to initiate the module's default configuration or startup procedure. The button was held in the required position while the board was powered on, following the procedure identified during the initial investigation. Once the module powered up, a serial communication connection was established with a computer using SSCOM serial terminal software. The serial interface was initially configured with the default communication parameters of 9600 baud, 8 data bits, no parity, and 1 stop bit (8N1).
-
 ![img8](img/8.png)
-
 After successful initialization, the module displayed a welcome message in SSCOM, confirming that the board was powered and that serial communication with the computer had been established. This initial response provided a useful starting point for identifying the device, inspecting its firmware information, retrieving its configuration parameters, and proceeding with further troubleshooting and radio-link configuration. The welcome message and subsequent configuration output were recorded for documentation and analysis, as shown in the diagram below.
 ```
 Welcome To Use T900
