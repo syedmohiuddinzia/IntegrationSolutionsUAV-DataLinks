@@ -35,8 +35,10 @@ architecture and configuration commands of the T900 could differ from those of t
 During the inspection, a small push button was identified on the OEM board. This button was used to initiate the module's default configuration or startup procedure. The button was held in the required position while the board was powered
 on, following the procedure identified during the initial investigation. Once the module powered up, a serial communication connection was established with a computer using SSCOM serial terminal software. The serial interface was initially configured with the default communication parameters of 9600 baud, 8 data bits, no parity, and 1 stop bit
 (8N1).
+
 <br>
-![img8](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/8.png)
+![img6](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/6.png)
+<br>
 After successful initialization, the module displayed a welcome message in SSCOM, confirming that the board was powered and that serial communication with the computer had been established. This initial response provided a useful starting
 point for identifying the device, inspecting its firmware information, retrieving its configuration parameters, and proceeding with further troubleshooting and radio-link configuration. The welcome message and subsequent configuration output were recorded for documentation and analysis, as shown in the diagram below.
 ```
@@ -83,7 +85,6 @@ The following AT commands were executed to configure the T900 data link module a
 to display the current configuration and verify that the settings had been applied successfully.
 <br>
 ![img9](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/9.png)
-
 
 For Slave Configuration (Airborne)
 The following AT commands were executed to configure the T900 data link module as the Slave unit for the airborne system. The AT&F11 command loaded the factory-default parameters for point-to-point Slave Mode. The ATS102=2 command configured the serial baud rate to 57600 bps, while ATS104=725527 assigned the same network ID as the Master unit to enable communication within the same network. The AT&W command saved the configuration parameters to the module's memory. Finally, the AT&V command was executed to display the current configuration and verify that the settings had been applied. This configuration established the intended Master/Slave arrangement, subject to confirming the local and destination addressing requirements for the specific T900 firmware.
