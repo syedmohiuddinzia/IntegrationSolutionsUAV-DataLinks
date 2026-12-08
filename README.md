@@ -37,7 +37,7 @@ on, following the procedure identified during the initial investigation. Once th
 (8N1).
 
 <br>
-![img6](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/6.png)
+![img8](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/8.png)
 <br>
 After successful initialization, the module displayed a welcome message in SSCOM, confirming that the board was powered and that serial communication with the computer had been established. This initial response provided a useful starting
 point for identifying the device, inspecting its firmware information, retrieving its configuration parameters, and proceeding with further troubleshooting and radio-link configuration. The welcome message and subsequent configuration output were recorded for documentation and analysis, as shown in the diagram below.
