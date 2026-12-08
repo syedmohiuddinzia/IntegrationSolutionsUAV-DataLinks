@@ -85,8 +85,7 @@ The following AT commands were executed to configure the T900 data link module a
 Now another same equipment was connected and its settings were checked and it was found that all the telemetries had the same configuration from the factory. Therefore it was decided to configure them for master and slave configurations so it pairs. 
 
 ## Post Configuration Connections
-<br>
-![img11](https://github.com/syedmohiuddinzia/IntegrationSolutionsUAV-DataLinks/blob/main/img/11.png)
+![img12](img/12.png)
 
 After configuring both telemetry units, they were powered off and left disconnected for a few seconds before being powered on again to apply the saved settings. Both units were then connected to the laptop through USB-to-RS232 cables to verify serial communication. Following the restart, successful communication between the Master and Slave units was observed, confirming that the configuration procedure had established a working data link between the two T900 telemetry modules.
 
